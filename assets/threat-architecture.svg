@@ -1,0 +1,88 @@
+<svg width="1200" height="292" viewBox="0 0 1200 292" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <pattern id="archDots" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#202026"/>
+    </pattern>
+    <clipPath id="stageClip">
+      <polygon points="0,0 1184,0 1200,16 1200,292 16,292 0,276"/>
+    </clipPath>
+    <marker id="arrRed" viewBox="0 0 8 8" refX="6" refY="4" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M 0 1 L 7 4 L 0 7 z" fill="#EF4444"/>
+    </marker>
+    <marker id="arrCyan" viewBox="0 0 8 8" refX="6" refY="4" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M 0 1 L 7 4 L 0 7 z" fill="#38BDF8"/>
+    </marker>
+  </defs>
+
+  <g clip-path="url(#stageClip)">
+    <rect width="1200" height="292" fill="#09090B"/>
+    <rect width="1200" height="292" fill="url(#archDots)"/>
+    <polygon points="1,1 1183,1 1199,17 1199,291 17,291 1,275" stroke="#26262C" stroke-width="1.5" fill="none"/>
+
+    <rect x="0" y="0" width="1200" height="32" fill="#0D0D11"/>
+    <line x1="0" y1="32" x2="1200" y2="32" stroke="#222226"/>
+    <text x="26" y="20" fill="#F4F4F5" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="10.5" letter-spacing="0.9">EXECUTION TOPOLOGY // OFFENSIVE CHAIN &amp; PRODUCTION ROUTING</text>
+    <text x="955" y="20" fill="#EF4444" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="10">[ LIVE PACKET TRACE ]</text>
+
+    <!-- Track 1: Offensive Attack Chain (CVSS 9.8) -->
+    <text x="28" y="64" fill="#EF4444" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="600">01 // EXPLOIT CHAIN RECONSTRUCTION [ CRITICAL // CVSS 9.8 ]</text>
+    <text x="895" y="64" fill="#A1A1AA" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="9.5">SCOPE: AUTHORIZED NDA APPSEC ENGAGEMENT</text>
+
+    <path id="chainPath1" d="M 244 106 L 320 106 M 572 106 L 648 106 M 880 106 L 956 106" stroke="#EF4444" stroke-width="1.6" marker-end="url(#arrRed)"/>
+    <path id="traceLine1" d="M 130 106 L 1060 106" stroke="none"/>
+    <circle r="3.8" fill="#EF4444">
+      <animateMotion dur="3.1s" repeatCount="indefinite" path="M 244 106 L 956 106"/>
+    </circle>
+
+    <!-- Chain Nodes -->
+    <g font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace">
+      <polygon points="28,76 232,76 244,88 244,136 40,136 28,124" fill="#111114" stroke="#34343B"/>
+      <text x="44" y="96" fill="#71717A" font-size="9">STEP 01 // ENUM</text>
+      <text x="44" y="116" fill="#F4F4F5" font-size="13" font-weight="600">SURFACE RECON</text>
+
+      <polygon points="324,76 560,76 572,88 572,136 336,136 324,124" fill="#141115" stroke="#EF4444"/>
+      <text x="340" y="96" fill="#EF4444" font-size="9">STEP 02 // UNPATCHED TARGET</text>
+      <text x="340" y="116" fill="#F4F4F5" font-size="12.5" font-weight="600">CVE-2023-38646 RCE</text>
+
+      <polygon points="652,76 868,76 880,88 880,136 664,136 652,124" fill="#111114" stroke="#EF4444"/>
+      <text x="668" y="96" fill="#EF4444" font-size="9">STEP 03 // PIVOT</text>
+      <text x="668" y="116" fill="#F4F4F5" font-size="13" font-weight="600">HOST MISCONFIG</text>
+
+      <polygon points="960,76 1156,76 1168,88 1168,136 972,136 960,124" fill="#141115" stroke="#EF4444"/>
+      <text x="976" y="96" fill="#EF4444" font-size="9">STEP 04 // IMPACT</text>
+      <text x="976" y="116" fill="#F4F4F5" font-size="13" font-weight="600">ROOT PRIV-ESC</text>
+    </g>
+
+    <line x1="28" y1="158" x2="1168" y2="158" stroke="#1E1E24" stroke-dasharray="4 4"/>
+
+    <!-- Track 2: Shipped Systems Routing (Durell + rendermw) -->
+    <text x="28" y="186" fill="#38BDF8" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="600">02 // PRODUCTION STACK TRACE [ DURELL.IN + RENDERMW ]</text>
+    <text x="904" y="186" fill="#A1A1AA" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="9.5">SLA: 701NS OVERHEAD // 117 PAGES INDEXED</text>
+
+    <path d="M 244 228 L 320 228" stroke="#38BDF8" stroke-width="1.5" marker-end="url(#arrCyan)"/>
+    <path d="M 572 228 L 648 228" stroke="#38BDF8" stroke-width="1.5" marker-end="url(#arrCyan)"/>
+    <path d="M 880 228 L 956 228" stroke="#38BDF8" stroke-width="1.5" marker-end="url(#arrCyan)"/>
+
+    <circle r="3.8" fill="#38BDF8">
+      <animateMotion dur="2.6s" repeatCount="indefinite" path="M 244 228 L 956 228"/>
+    </circle>
+
+    <g font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace">
+      <polygon points="28,198 232,198 244,210 244,258 40,258 28,246" fill="#111114" stroke="#34343B"/>
+      <text x="44" y="218" fill="#71717A" font-size="9">01 // AWS IAC</text>
+      <text x="44" y="238" fill="#F4F4F5" font-size="12.5" font-weight="600">TERRAFORM + EC2</text>
+
+      <polygon points="324,198 560,198 572,210 572,258 336,258 324,246" fill="#111114" stroke="#A855F7"/>
+      <text x="340" y="218" fill="#A855F7" font-size="9">02 // CMS + AUTH</text>
+      <text x="340" y="238" fill="#F4F4F5" font-size="12.5" font-weight="600">EXPRESS + 15-CMS</text>
+
+      <polygon points="652,198 868,198 880,210 880,258 664,258 652,246" fill="#10151A" stroke="#38BDF8"/>
+      <text x="668" y="218" fill="#38BDF8" font-size="9">03 // 0 RUNTIME DEPS</text>
+      <text x="668" y="238" fill="#F4F4F5" font-size="12.5" font-weight="600">RENDERMW (701ns)</text>
+
+      <polygon points="960,198 1156,198 1168,210 1168,258 972,258 960,246" fill="#10151A" stroke="#38BDF8"/>
+      <text x="976" y="218" fill="#38BDF8" font-size="9">04 // OUTPUT (48H)</text>
+      <text x="976" y="238" fill="#F4F4F5" font-size="12.5" font-weight="600">117 INDEXED URLS</text>
+    </g>
+  </g>
+</svg>
