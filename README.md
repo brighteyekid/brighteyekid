@@ -10,11 +10,11 @@
 </p>
 
 <p>
-  <code>250K+ AUDITED RECORDS (NDA)</code> &middot;
+  <code>250K+ RECORDS AUDITED (NDA)</code> &middot;
   <code>701NS RENDERMW</code> &middot;
-  <code>117 INDEXED IN 48H (DURELL.IN)</code> &middot;
-  <code>62,000+ PII IDOR</code> &middot;
-  <code>CVE-2023-38646 EXPLOIT CHAIN</code>
+  <code>117 PAGES / 48H</code> &middot;
+  <code>62K+ PII IDOR</code> &middot;
+  <code>CVE-2023-38646 CHAIN</code>
 </p>
 
 **[DOSSIER](https://chandra-is-dev.vercel.app)** &middot; **[GITHUB](https://github.com/brighteyekid)** &middot; **[NPM // RENDERMW](https://www.npmjs.com/package/rendermw)** &middot; **[EMAIL](mailto:chandrabhayal1604@gmail.com)** &middot; **[LINKEDIN](https://linkedin.com/in/chandrabhayal)**
