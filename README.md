@@ -5,13 +5,13 @@
 </div>
 
 <p align="center">
-  <a href="https://chandra-is-dev.vercel.app/"><strong><code>[ LIVE DOSSIER // chandra-is-dev.vercel.app ]</code></strong></a>
-  &nbsp;&nbsp;/&nbsp;&nbsp;
-  <a href="mailto:chandrabhayal1604@gmail.com"><strong><code>[ EMAIL // chandrabhayal1604@gmail.com ]</code></strong></a>
-  &nbsp;&nbsp;/&nbsp;&nbsp;
-  <a href="https://linkedin.com/in/chandrabhayal"><strong><code>[ LINKEDIN // /in/chandrabhayal ]</code></strong></a>
-  &nbsp;&nbsp;/&nbsp;&nbsp;
-  <a href="https://www.npmjs.com/package/rendermw"><strong><code>[ NPM // rendermw ]</code></strong></a>
+  <a href="https://chandra-is-dev.vercel.app/"><strong><code>[ PORTFOLIO // chandra-is-dev.vercel.app ]</code></strong></a>
+  &nbsp;&middot;&nbsp;
+  <a href="mailto:chandrabhayal1604@gmail.com"><strong><code>[ CHANDRABHAYAL1604@GMAIL.COM ]</code></strong></a>
+  &nbsp;&middot;&nbsp;
+  <a href="https://linkedin.com/in/chandrabhayal"><strong><code>[ LINKEDIN ]</code></strong></a>
+  &nbsp;&middot;&nbsp;
+  <a href="https://www.npmjs.com/package/rendermw"><strong><code>[ NPM // RENDERMW ]</code></strong></a>
 </p>
 
 <br />
