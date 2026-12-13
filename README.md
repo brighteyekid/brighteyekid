@@ -9,9 +9,13 @@
   Offensive AppSec &amp; DevSecOps Engineer operating across both sides of the boundary: uncovering pre-auth RCE chains, exposed cloud datastores, blind SSRF, NoSQLi, and IDOR flaws—while shipping Terraform/AWS platforms, <code>701ns</code> zero-dependency Node middleware, custom Debian live-build OS images, and MCP-driven security scanners.
 </p>
 
-```text
-250K+ AUDITED RECORDS (NDA)  //  701NS RENDERMW  //  117 INDEXED IN 48H (DURELL.IN)  //  62,000+ PII IDOR DISCLOSURE  //  CVE-2023-38646 EXPLOIT CHAIN
-```
+<p>
+  <code>250K+ AUDITED RECORDS (NDA)</code> &middot;
+  <code>701NS RENDERMW</code> &middot;
+  <code>117 INDEXED IN 48H (DURELL.IN)</code> &middot;
+  <code>62,000+ PII IDOR</code> &middot;
+  <code>CVE-2023-38646 EXPLOIT CHAIN</code>
+</p>
 
 **[DOSSIER](https://chandra-is-dev.vercel.app)** &middot; **[GITHUB](https://github.com/brighteyekid)** &middot; **[NPM // RENDERMW](https://www.npmjs.com/package/rendermw)** &middot; **[EMAIL](mailto:chandrabhayal1604@gmail.com)** &middot; **[LINKEDIN](https://linkedin.com/in/chandrabhayal)**
 
