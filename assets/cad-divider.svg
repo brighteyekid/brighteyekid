@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 20" width="100%" role="presentation">
+  <line x1="0" y1="10" x2="432" y2="10" stroke="#27272E" stroke-width="1" />
+  <line x1="528" y1="10" x2="960" y2="10" stroke="#27272E" stroke-width="1" />
+  <line x1="0" y1="6" x2="0" y2="14" stroke="#34343B" stroke-width="1.5" />
+  <line x1="160" y1="8" x2="160" y2="12" stroke="#34343B" stroke-width="1" />
+  <line x1="320" y1="8" x2="320" y2="12" stroke="#34343B" stroke-width="1" />
+  <line x1="640" y1="8" x2="640" y2="12" stroke="#34343B" stroke-width="1" />
+  <line x1="800" y1="8" x2="800" y2="12" stroke="#34343B" stroke-width="1" />
+  <line x1="960" y1="6" x2="960" y2="14" stroke="#34343B" stroke-width="1.5" />
+  <polygon points="442,3 518,3 524,10 518,17 442,17 436,10" fill="#09090B" stroke="#27272E" stroke-width="1" />
+  <rect x="466" y="8" width="4" height="4" fill="#EF4444" />
+  <text x="480" y="13.5" fill="#9494A0" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" letter-spacing="1.4">//</text>
+</svg>
