@@ -1,0 +1,141 @@
+<svg width="1200" height="310" viewBox="0 0 1200 310" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="visorGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E0F2FE" stop-opacity="0.95"/>
+      <stop offset="45%" stop-color="#38BDF8" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0.82"/>
+    </linearGradient>
+    <radialGradient id="hmdGlow" cx="50%" cy="48%" r="50%">
+      <stop offset="0%" stop-color="#A855F7" stop-opacity="0.22"/>
+      <stop offset="65%" stop-color="#EF4444" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#09090B" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="footerClip">
+      <polygon points="0,0 1184,0 1200,16 1200,310 16,310 0,294"/>
+    </clipPath>
+    <clipPath id="stageLeftClip">
+      <rect x="0" y="34" width="690" height="276"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#footerClip)">
+    <rect width="1200" height="310" fill="#09090B"/>
+    <polygon points="1,1 1183,1 1199,17 1199,309 17,309 1,293" stroke="#26262C" stroke-width="1.5" fill="none"/>
+
+    <!-- Header Bar -->
+    <rect x="0" y="0" width="1200" height="34" fill="#0D0D11"/>
+    <line x1="0" y1="34" x2="1200" y2="34" stroke="#222226"/>
+    <text x="26" y="21" fill="#A1A1AA" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="10.5" letter-spacing="0.9">ctOS_PROFILER v4.2 // PILOT_NODE: SU-57_FELON</text>
+    <text x="1038" y="21" fill="#EF4444" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="10">[ 3D_HMD // ACTIVE ]</text>
+
+    <!-- Left Visual Pane: Su-57 ZSh-10 Pilot Helmet + KM-36M Mask + HUD Rings -->
+    <g clip-path="url(#stageLeftClip)">
+      <ellipse cx="345" cy="158" rx="220" ry="130" fill="url(#hmdGlow)"/>
+      <line x1="233" y1="184" x2="-229" y2="288" stroke="#4C1D95" stroke-width="0.9" opacity="0.55"/>
+      <line x1="249" y1="184" x2="-147" y2="288" stroke="#4C1D95" stroke-width="0.9" opacity="0.55"/>
+      <line x1="265" y1="184" x2="-65" y2="288" stroke="#4C1D95" stroke-width="0.9" opacity="0.55"/>
+      <line x1="281" y1="184" x2="17" y2="288" stroke="#4C1D95" stroke-width="0.9" opacity="0.55"/>
+      <line x1="297" y1="184" x2="99" y2="288" stroke="#4C1D95" stroke-width="0.9" opacity="0.55"/>
+      <line x1="313" y1="184" x2="181" y2="288" stroke="#4C1D95" stroke-width="0.9" opacity="0.55"/>
+      <line x1="329" y1="184" x2="263" y2="288" stroke="#4C1D95" stroke-width="0.9" opacity="0.55"/>
+      <line x1="345" y1="184" x2="345" y2="288" stroke="#4C1D95" stroke-width="0.9" opacity="0.55"/>
+      <line x1="361" y1="184" x2="427" y2="288" stroke="#4C1D95" stroke-width="0.9" opacity="0.55"/>
+      <line x1="377" y1="184" x2="509" y2="288" stroke="#4C1D95" stroke-width="0.9" opacity="0.55"/>
+      <line x1="393" y1="184" x2="591" y2="288" stroke="#4C1D95" stroke-width="0.9" opacity="0.55"/>
+      <line x1="409" y1="184" x2="673" y2="288" stroke="#4C1D95" stroke-width="0.9" opacity="0.55"/>
+      <line x1="425" y1="184" x2="755" y2="288" stroke="#4C1D95" stroke-width="0.9" opacity="0.55"/>
+      <line x1="441" y1="184" x2="837" y2="288" stroke="#4C1D95" stroke-width="0.9" opacity="0.55"/>
+      <line x1="457" y1="184" x2="919" y2="288" stroke="#4C1D95" stroke-width="0.9" opacity="0.55"/>
+      <line x1="20" y1="196" x2="670" y2="196" stroke="#4C1D95" stroke-width="0.8" opacity="0.25"/>
+      <line x1="20" y1="217" x2="670" y2="217" stroke="#4C1D95" stroke-width="0.8" opacity="0.35"/>
+      <line x1="20" y1="238" x2="670" y2="238" stroke="#4C1D95" stroke-width="0.8" opacity="0.45"/>
+      <line x1="20" y1="259" x2="670" y2="259" stroke="#4C1D95" stroke-width="0.8" opacity="0.55"/>
+      <line x1="20" y1="280" x2="670" y2="280" stroke="#4C1D95" stroke-width="0.8" opacity="0.65"/>
+
+      <!-- Orbiting HMD Pitch & Azimuth HUD Rings -->
+      <ellipse cx="345" cy="162" rx="142" ry="38" stroke="#A855F7" stroke-width="1.4" stroke-dasharray="14 6 4 6" opacity="0.72">
+        <animateTransform attributeName="transform" type="rotate" from="-14 345 162" to="346 345 162" dur="22s" repeatCount="indefinite"/>
+      </ellipse>
+      <ellipse cx="345" cy="162" rx="124" ry="30" stroke="#EF4444" stroke-width="1.2" stroke-dasharray="10 8" opacity="0.65">
+        <animateTransform attributeName="transform" type="rotate" from="376 345 162" to="16 345 162" dur="17s" repeatCount="indefinite"/>
+      </ellipse>
+
+      <!-- Rounded ZSh-10 Stealth Composite Helmet Dome -->
+      <path d="M 274 176 L 260 138 L 274 96 L 308 72 L 382 72 L 416 96 L 430 138 L 416 176 L 392 186 L 298 186 Z"
+            fill="#141418" stroke="#A855F7" stroke-width="1.6"/>
+      <!-- Armored Ear Comms Pods L/R -->
+      <polygon points="260,122 276,112 282,168 264,162" fill="#1C1C24" stroke="#E4E4E7" stroke-width="1.2"/>
+      <polygon points="430,122 414,112 408,168 426,162" fill="#1C1C24" stroke="#E4E4E7" stroke-width="1.2"/>
+
+      <!-- Dorsal Stealth Ridge & Crimson NSCI Forehead Pod -->
+      <polygon points="334,70 356,70 362,104 328,104" fill="#1F1F28" stroke="#EF4444" stroke-width="1.3"/>
+      <rect x="339" y="80" width="12" height="5" fill="#EF4444">
+        <animate attributeName="opacity" values="1;0.35;1" dur="1.5s" repeatCount="indefinite"/>
+      </rect>
+
+      <!-- Swept Reflective Electric-Cyan Bubble Visor w/ Nose Notch -->
+      <path d="M 284 114 L 314 102 L 376 102 L 406 114 L 408 148 L 374 148 L 345 134 L 316 148 L 282 148 Z"
+            fill="url(#visorGrad)" stroke="#E0F2FE" stroke-width="1.5"/>
+      <!-- Visor Target Crosshair Reticle -->
+      <line x1="364" y1="118" x2="380" y2="118" stroke="#FFFFFF" stroke-width="1.2"/>
+      <line x1="372" y1="110" x2="372" y2="126" stroke="#FFFFFF" stroke-width="1.2"/>
+      <!-- Specular Gloss Streak -->
+      <polygon points="296,108 326,104 304,144 288,144" fill="#FFFFFF" opacity="0.34"/>
+
+      <!-- KM-36M Triangular Oxygen Mask + Crimson Bayonet Clasps -->
+      <line x1="278" y1="146" x2="310" y2="160" stroke="#EF4444" stroke-width="2.6"/>
+      <line x1="412" y1="146" x2="380" y2="160" stroke="#EF4444" stroke-width="2.6"/>
+      <polygon points="345,134 380,158 370,198 345,212 320,198 310,158" fill="#1B1B22" stroke="#F4F4F5" stroke-width="1.5"/>
+      <polygon points="345,138 362,164 345,196 328,164" fill="#272732" stroke="#A1A1AA" stroke-width="1"/>
+      <circle cx="345" cy="176" r="8" fill="#09090B" stroke="#EF4444" stroke-width="1.4"/>
+      <line x1="339" y1="176" x2="351" y2="176" stroke="#F4F4F5" stroke-width="1"/>
+
+      <!-- Segmented Ribbed Oxygen Supply Hose -->
+      <path d="M 345 212 Q 338 248 312 292" stroke="#D4D4D8" stroke-width="11" stroke-linecap="round" fill="none"/>
+      <path d="M 345 212 Q 338 248 312 292" stroke="#09090B" stroke-width="9" stroke-dasharray="4 4" fill="none"/>
+      <path d="M 345 212 Q 338 248 312 292" stroke="#A855F7" stroke-width="2" stroke-dasharray="2 6" fill="none"/>
+
+      <!-- Avionics Scan Sweep Line -->
+      <line x1="230" y1="74" x2="460" y2="74" stroke="#EF4444" stroke-width="1" opacity="0.55">
+        <animate attributeName="y1" values="72;222;72" dur="3.6s" repeatCount="indefinite"/>
+        <animate attributeName="y2" values="72;222;72" dur="3.6s" repeatCount="indefinite"/>
+      </line>
+
+      <!-- Bottom Stage Telemetry -->
+      <text x="22" y="295" fill="#71717A" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="9.5">SU-57 // ZSH-10_FELON_3D // VISOR:LOCKED</text>
+      <text x="530" y="295" fill="#38BDF8" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="9.5">[ Z-BUF:3D // 60FPS ]</text>
+    </g>
+
+    <line x1="690" y1="34" x2="690" y2="310" stroke="#222226"/>
+
+    <!-- Right Dossier Column -->
+    <g transform="translate(716, 56)" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace">
+      <text x="0" y="10" fill="#EF4444" font-size="10.5" letter-spacing="0.9">PROFILER // ACTIVE</text>
+      <text x="330" y="10" fill="#63636E" font-size="10">GMT+5:30 // CHENNAI</text>
+      <line x1="0" y1="22" x2="458" y2="22" stroke="#222226"/>
+
+      <text x="0" y="46" fill="#63636E" font-size="10.5">SUBJECT</text>
+      <text x="128" y="46" fill="#F4F4F5" font-size="10.5">CHANDRA BHAYAL</text>
+
+      <text x="0" y="68" fill="#63636E" font-size="10.5">DISCIPLINE</text>
+      <text x="128" y="68" fill="#F4F4F5" font-size="10.5">DEVSECOPS / APPSEC / FULL-STACK</text>
+
+      <text x="0" y="90" fill="#63636E" font-size="10.5">COORDS</text>
+      <text x="128" y="90" fill="#F4F4F5" font-size="10.5">13.0827 N // 80.2707 E</text>
+
+      <text x="0" y="112" fill="#63636E" font-size="10.5">ACTIVE_NODE</text>
+      <text x="128" y="112" fill="#EF4444" font-size="10.5">OFFENSIVE_CHAIN // NDA AUDITS</text>
+
+      <text x="0" y="134" fill="#63636E" font-size="10.5">SIGNAL_LVL</text>
+      <text x="128" y="134" fill="#F4F4F5" font-size="10.5">[############] 9.8 CVSS</text>
+
+      <rect x="0" y="150" width="458" height="44" fill="#111114" stroke="#222226"/>
+      <text x="12" y="167" fill="#71717A" font-size="9">CHANNEL_DIRECT // [ VERIFIED ]</text>
+      <text x="12" y="184" fill="#F4F4F5" font-size="10">chandrabhayal1604@gmail.com  //  chandra-is-dev.vercel.app</text>
+
+      <line x1="0" y1="208" x2="458" y2="208" stroke="#222226"/>
+      <text x="0" y="226" fill="#A1A1AA" font-size="9.5">&gt; 250K+ EXPOSED RECORDS IDENTIFIED (NDA AUDIT)</text>
+      <text x="0" y="242" fill="#A1A1AA" font-size="9.5">&gt; CVE-2023-38646 EXPLOIT CHAIN + HOST PRIV-ESC</text>
+    </g>
+  </g>
+</svg>
